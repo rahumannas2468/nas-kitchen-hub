@@ -1,0 +1,2 @@
+{ "name": "nas-kitchen-hub-server", "version": "1.0.0", "private": true, "description": "NAS Kitchen Hub — server edition (Node 22, no dependencies)",
+  "engines": { "node": ">=22.13" }, "scripts": { "start": "node server.js", "test": "node tests/server.test.js", "backup": "node scripts/backup.js" } }
